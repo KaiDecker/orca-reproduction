@@ -1,0 +1,17 @@
+Resolved 10 packages in 1.09s
+Downloading ortools (17.2MiB)
+ Downloaded ortools
+Prepared 2 packages in 30.79s
+Uninstalled 2 packages in 290ms
+Installed 9 packages in 1.37s
+ + absl-py==2.5.1
+ + immutabledict==4.3.1
+ - numpy==2.4.2
+ + numpy==1.26.4
+ + ortools==9.12.4544
+ + pandas==2.3.3
+ + protobuf==5.29.6
+ - python-dateutil==4.0.0
+ + python-dateutil==2.9.0.post0
+ + pytz==2026.6
+ + six==1.17.0

@@ -1,0 +1,38 @@
+{
+  "Blog": {
+    "url": "https://archive.ics.uci.edu/static/public/304/blogfeedback.zip",
+    "doi": "10.24432/C58S3F",
+    "archive": "blogfeedback.zip",
+    "archive_sha256": "1ba74e5ad920f7cd037502b2968581cc695146a226a73eff52fe8ad875ed4bcf",
+    "member": "blogData_train.csv",
+    "member_sha256": "f3cc953ea9913361be6d3bae2c393eef73eab57b1cb8e5bf8a22f1e5eb5dd05f",
+    "raw_rows": 52397,
+    "skip_initial_rows": 0,
+    "rows": 52397,
+    "features": 280
+  },
+  "Fb1": {
+    "url": "https://archive.ics.uci.edu/static/public/363/facebook+comment+volume+dataset.zip",
+    "doi": "10.24432/C5Q886",
+    "archive": "facebook.zip",
+    "archive_sha256": "f073dc6c33ee8704cd4eb05d982974debce255028a08babf6d4b0785d9ee31f8",
+    "member": "Dataset/Training/Features_Variant_1.csv",
+    "member_sha256": "f8a739d1d95318694a7827fe5cc07d7ff5478ef9200a529f7625f8a45838a611",
+    "raw_rows": 40949,
+    "skip_initial_rows": 1,
+    "rows": 40948,
+    "features": 53
+  },
+  "Fb2": {
+    "url": "https://archive.ics.uci.edu/static/public/363/facebook+comment+volume+dataset.zip",
+    "doi": "10.24432/C5Q886",
+    "archive": "facebook.zip",
+    "archive_sha256": "f073dc6c33ee8704cd4eb05d982974debce255028a08babf6d4b0785d9ee31f8",
+    "member": "Dataset/Training/Features_Variant_2.csv",
+    "member_sha256": "f202a8462a941c19cde8523cc7bcfb01cade7729e746484cc8f642489b9f9355",
+    "raw_rows": 81312,
+    "skip_initial_rows": 1,
+    "rows": 81311,
+    "features": 53
+  }
+}

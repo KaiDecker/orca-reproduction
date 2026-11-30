@@ -1,0 +1,102 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Blog (52397, 280), raw response [0.0, 1424.0]
+Blog seed 0 (formal)
+  QRF fit 59.1s
+  QRF prediction 7.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 69.6s; process peak 575 MiB
+Blog seed 1 (formal)
+  QRF fit 52.8s
+  QRF prediction 7.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 64.2s; process peak 584 MiB
+Blog seed 2 (formal)
+  QRF fit 56.0s
+  QRF prediction 7.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 67.0s; process peak 585 MiB
+Blog seed 3 (formal)
+  QRF fit 53.1s
+  QRF prediction 7.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 64.9s; process peak 585 MiB
+Blog seed 4 (formal)
+  QRF fit 63.1s
+  QRF prediction 7.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 73.7s; process peak 585 MiB
+Blog seed 5 (formal)
+  QRF fit 50.9s
+  QRF prediction 7.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 61.7s; process peak 585 MiB
+Blog seed 6 (formal)
+  QRF fit 51.7s
+  QRF prediction 7.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 62.5s; process peak 585 MiB
+Blog seed 7 (formal)
+  QRF fit 54.8s
+  QRF prediction 7.6s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 66.4s; process peak 585 MiB
+Blog seed 8 (formal)
+  QRF fit 51.2s
+  QRF prediction 7.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 61.8s; process peak 585 MiB
+Blog seed 9 (formal)
+  QRF fit 49.3s
+  QRF prediction 7.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 60.4s; process peak 586 MiB
+Blog seed 10 (formal)
+  QRF fit 52.1s

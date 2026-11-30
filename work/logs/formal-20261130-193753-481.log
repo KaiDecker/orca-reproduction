@@ -1,0 +1,802 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Blog (52397, 280), raw response [0.0, 1424.0]
+Blog seed 0 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 3.9s; process peak 551 MiB
+Blog seed 1 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 5.0s; process peak 551 MiB
+Blog seed 2 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 3.8s; process peak 551 MiB
+Blog seed 3 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 4.0s; process peak 551 MiB
+Blog seed 4 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 4.0s; process peak 551 MiB
+Blog seed 5 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 3.6s; process peak 551 MiB
+Blog seed 6 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 4.4s; process peak 551 MiB
+Blog seed 7 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 4.4s; process peak 551 MiB
+Blog seed 8 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 4.3s; process peak 551 MiB
+Blog seed 9 (formal)
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 4.6s; process peak 551 MiB
+Blog seed 10 (formal)
+  QRF fit 58.0s
+  QRF prediction 7.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 69.0s; process peak 587 MiB
+Blog seed 11 (formal)
+  QRF fit 48.9s
+  QRF prediction 7.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.5s; process peak 587 MiB
+Blog seed 12 (formal)
+  QRF fit 54.8s
+  QRF prediction 7.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 66.8s; process peak 588 MiB
+Blog seed 13 (formal)
+  QRF fit 55.3s
+  QRF prediction 7.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 66.9s; process peak 588 MiB
+Blog seed 14 (formal)
+  QRF fit 65.0s
+  QRF prediction 7.7s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 78.9s; process peak 589 MiB
+Blog seed 15 (formal)
+  QRF fit 68.8s
+  QRF prediction 8.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 81.3s; process peak 590 MiB
+Blog seed 16 (formal)
+  QRF fit 57.8s
+  QRF prediction 7.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 69.3s; process peak 590 MiB
+Blog seed 17 (formal)
+  QRF fit 53.4s
+  QRF prediction 6.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 64.2s; process peak 592 MiB
+Blog seed 18 (formal)
+  QRF fit 53.6s
+  QRF prediction 7.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 64.3s; process peak 592 MiB
+Blog seed 19 (formal)
+  QRF fit 48.4s
+  QRF prediction 7.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.1s; process peak 592 MiB
+Blog seed 20 (formal)
+  QRF fit 48.6s
+  QRF prediction 6.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.0s; process peak 592 MiB
+Blog seed 21 (formal)
+  QRF fit 47.9s
+  QRF prediction 6.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 58.6s; process peak 592 MiB
+Blog seed 22 (formal)
+  QRF fit 48.4s
+  QRF prediction 6.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.6s; process peak 594 MiB
+Blog seed 23 (formal)
+  QRF fit 48.5s
+  QRF prediction 6.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.2s; process peak 596 MiB
+Blog seed 24 (formal)
+  QRF fit 48.4s
+  QRF prediction 6.6s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.0s; process peak 596 MiB
+Blog seed 25 (formal)
+  QRF fit 48.9s
+  QRF prediction 6.7s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.0s; process peak 597 MiB
+Blog seed 26 (formal)
+  QRF fit 49.2s
+  QRF prediction 6.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.5s; process peak 597 MiB
+Blog seed 27 (formal)
+  QRF fit 48.4s
+  QRF prediction 7.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 58.9s; process peak 597 MiB
+Blog seed 28 (formal)
+  QRF fit 49.9s
+  QRF prediction 7.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 60.5s; process peak 597 MiB
+Blog seed 29 (formal)
+  QRF fit 47.2s
+  QRF prediction 6.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 59.3s; process peak 597 MiB
+Fb1 (40948, 53), raw response [0.0, 1305.0]
+Fb1 seed 0 (formal)
+  QRF fit 7.7s
+  QRF prediction 3.6s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.4s; process peak 597 MiB
+Fb1 seed 1 (formal)
+  QRF fit 8.0s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 17.0s; process peak 597 MiB
+Fb1 seed 2 (formal)
+  QRF fit 7.8s
+  QRF prediction 3.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.4s; process peak 597 MiB
+Fb1 seed 3 (formal)
+  QRF fit 8.8s
+  QRF prediction 5.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 20.2s; process peak 597 MiB
+Fb1 seed 4 (formal)
+  QRF fit 8.0s
+  QRF prediction 5.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 18.7s; process peak 597 MiB
+Fb1 seed 5 (formal)
+  QRF fit 7.6s
+  QRF prediction 3.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.2s; process peak 597 MiB
+Fb1 seed 6 (formal)
+  QRF fit 8.1s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 17.7s; process peak 597 MiB
+Fb1 seed 7 (formal)
+  QRF fit 7.9s
+  QRF prediction 4.6s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.8s; process peak 597 MiB
+Fb1 seed 8 (formal)
+  QRF fit 7.7s
+  QRF prediction 3.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.5s; process peak 597 MiB
+Fb1 seed 9 (formal)
+  QRF fit 8.1s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 17.7s; process peak 597 MiB
+Fb1 seed 10 (formal)
+  QRF fit 8.3s
+  QRF prediction 3.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.2s; process peak 597 MiB
+Fb1 seed 11 (formal)
+  QRF fit 7.6s
+  QRF prediction 3.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 14.6s; process peak 597 MiB
+Fb1 seed 12 (formal)
+  QRF fit 7.7s
+  QRF prediction 3.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.6s; process peak 597 MiB
+Fb1 seed 13 (formal)
+  QRF fit 8.8s
+  QRF prediction 4.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 18.9s; process peak 597 MiB
+Fb1 seed 14 (formal)
+  QRF fit 7.5s
+  QRF prediction 3.6s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.5s; process peak 597 MiB
+Fb1 seed 15 (formal)
+  QRF fit 8.7s
+  QRF prediction 4.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 17.1s; process peak 597 MiB
+Fb1 seed 16 (formal)
+  QRF fit 7.4s
+  QRF prediction 3.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.4s; process peak 597 MiB
+Fb1 seed 17 (formal)
+  QRF fit 8.0s
+  QRF prediction 3.7s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.7s; process peak 597 MiB
+Fb1 seed 18 (formal)
+  QRF fit 8.8s
+  QRF prediction 4.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 17.5s; process peak 597 MiB
+Fb1 seed 19 (formal)
+  QRF fit 7.9s
+  QRF prediction 3.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.8s; process peak 597 MiB
+Fb1 seed 20 (formal)
+  QRF fit 7.7s
+  QRF prediction 3.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.2s; process peak 597 MiB
+Fb1 seed 21 (formal)
+  QRF fit 7.9s
+  QRF prediction 3.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.3s; process peak 597 MiB
+Fb1 seed 22 (formal)
+  QRF fit 8.1s
+  QRF prediction 5.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 19.6s; process peak 597 MiB
+Fb1 seed 23 (formal)
+  QRF fit 7.7s
+  QRF prediction 3.7s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.4s; process peak 597 MiB
+Fb1 seed 24 (formal)
+  QRF fit 8.8s
+  QRF prediction 5.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 18.5s; process peak 597 MiB
+Fb1 seed 25 (formal)
+  QRF fit 7.8s
+  QRF prediction 3.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 14.7s; process peak 597 MiB
+Fb1 seed 26 (formal)
+  QRF fit 7.9s
+  QRF prediction 5.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.8s; process peak 597 MiB
+Fb1 seed 27 (formal)
+  QRF fit 7.9s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 16.9s; process peak 597 MiB
+Fb1 seed 28 (formal)
+  QRF fit 8.0s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 17.4s; process peak 597 MiB
+Fb1 seed 29 (formal)
+  QRF fit 8.0s
+  QRF prediction 5.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 19.7s; process peak 597 MiB
+Fb2 (81311, 53), raw response [0.0, 1966.0]
+Fb2 seed 0 (formal)
+  QRF fit 21.2s
+  QRF prediction 4.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.0s; process peak 597 MiB
+Fb2 seed 1 (formal)
+  QRF fit 22.3s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 33.2s; process peak 597 MiB
+Fb2 seed 2 (formal)
+  QRF fit 24.9s
+  QRF prediction 6.6s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 36.5s; process peak 597 MiB
+Fb2 seed 3 (formal)
+  QRF fit 22.4s
+  QRF prediction 6.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 34.0s; process peak 597 MiB
+Fb2 seed 4 (formal)
+  QRF fit 21.0s
+  QRF prediction 5.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.1s; process peak 597 MiB
+Fb2 seed 5 (formal)
+  QRF fit 22.2s
+  QRF prediction 5.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 32.3s; process peak 597 MiB
+Fb2 seed 6 (formal)
+  QRF fit 21.7s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.6s; process peak 597 MiB
+Fb2 seed 7 (formal)
+  QRF fit 22.2s
+  QRF prediction 6.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 33.9s; process peak 597 MiB
+Fb2 seed 8 (formal)
+  QRF fit 24.3s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 34.3s; process peak 597 MiB
+Fb2 seed 9 (formal)
+  QRF fit 24.1s
+  QRF prediction 7.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 34.9s; process peak 597 MiB
+Fb2 seed 10 (formal)
+  QRF fit 22.2s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 32.3s; process peak 597 MiB
+Fb2 seed 11 (formal)
+  QRF fit 21.8s
+  QRF prediction 6.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.7s; process peak 597 MiB
+Fb2 seed 12 (formal)
+  QRF fit 26.2s
+  QRF prediction 6.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 36.9s; process peak 597 MiB
+Fb2 seed 13 (formal)
+  QRF fit 23.1s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 32.1s; process peak 597 MiB
+Fb2 seed 14 (formal)
+  QRF fit 22.3s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.2s; process peak 597 MiB
+Fb2 seed 15 (formal)
+  QRF fit 23.9s
+  QRF prediction 6.5s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 33.9s; process peak 597 MiB
+Fb2 seed 16 (formal)
+  QRF fit 21.3s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 29.9s; process peak 597 MiB
+Fb2 seed 17 (formal)
+  QRF fit 21.4s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 30.6s; process peak 597 MiB
+Fb2 seed 18 (formal)
+  QRF fit 23.3s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 33.5s; process peak 597 MiB
+Fb2 seed 19 (formal)
+  QRF fit 22.9s
+  QRF prediction 7.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 34.8s; process peak 597 MiB
+Fb2 seed 20 (formal)
+  QRF fit 22.4s
+  QRF prediction 6.9s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 35.0s; process peak 597 MiB
+Fb2 seed 21 (formal)
+  QRF fit 23.8s
+  QRF prediction 5.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 33.0s; process peak 597 MiB
+Fb2 seed 22 (formal)
+  QRF fit 23.2s
+  QRF prediction 5.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 32.1s; process peak 597 MiB
+Fb2 seed 23 (formal)
+  QRF fit 22.1s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.1s; process peak 597 MiB
+Fb2 seed 24 (formal)
+  QRF fit 21.5s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 30.5s; process peak 597 MiB
+Fb2 seed 25 (formal)
+  QRF fit 22.0s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 30.7s; process peak 597 MiB
+Fb2 seed 26 (formal)
+  QRF fit 21.7s
+  QRF prediction 5.1s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 30.5s; process peak 597 MiB
+Fb2 seed 27 (formal)
+  QRF fit 22.6s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.4s; process peak 597 MiB
+Fb2 seed 28 (formal)
+  QRF fit 21.4s
+  QRF prediction 5.3s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.5s; process peak 597 MiB
+Fb2 seed 29 (formal)
+  QRF fit 22.1s
+  QRF prediction 5.4s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 31.4s; process peak 597 MiB

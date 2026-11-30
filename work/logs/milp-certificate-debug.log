@@ -1,0 +1,162 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+MIP has 215 rows; 679 cols; 1049 nonzeros; 179 integer variables (179 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e-17, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [4e+02, 4e+02]
+WARNING: Problem has some excessively small costs
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+215 rows, 679 cols, 1049 nonzeros 0s
+195 rows, 82 cols, 315 nonzeros 0s
+61 rows, 60 cols, 237 nonzeros 0s
+43 rows, 56 cols, 205 nonzeros 0s
+Presolve reductions: rows 43(-172); columns 56(-623); nonzeros 205(-844) 
+
+MIP start solution is feasible: objective value is 1.99410349356
+MIP start solution is feasible in the reduced space: objective value is 0.165273962038
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0 100.00%   0.165273962     0.165273962        0.00%        0      0      0         0     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      0.165273962038
+  Dual bound        0.165273962038
+  Gap               0%
+  P-D integral      0.01
+  Solution status   feasible
+                    0.165273962038 (objective)
+  Timing            0.01
+                    0.00 (Presolve)
+                    0.00 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             0
+  Repair LPs        0
+  LP iterations     0
+status: HighsModelStatus.kOptimal info: 0.16527396203766997 0.16527396203766997 0.0 0.0 count: 679
+solution cost 1.9941034935627255 covered indicator sum 453.0
+{'thresholds': array([0.00291476, 0.        , 0.        , 1.        , 0.        ,
+       0.        , 0.        , 0.        , 0.09801929, 0.        ,
+       0.17201962, 0.00291476, 0.09297498, 0.20683479, 0.        ,
+       0.0744322 , 0.        , 0.00291476, 0.11938939, 0.22168893]), 'details': {'solver': 'HiGHS', 'status': 'Optimal', 'certified_optimal': True, 'objective_total': 1.9941034935627258, 'best_bound': 0.16527396203766997, 'optimality_gap': 0.9171186638149926, 'time_limit': 45, 'wall_time': 0.006827299999713432, 'nodes': 0, 'warm_start_used_as_output': False, 'exploration_count': 453, 'exploration_quota': 450}}
+MIP has 215 rows; 679 cols; 1049 nonzeros; 179 integer variables (179 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e-17, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [4e+02, 4e+02]
+WARNING: Problem has some excessively small costs
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+215 rows, 679 cols, 1049 nonzeros 0s
+195 rows, 82 cols, 315 nonzeros 0s
+61 rows, 60 cols, 237 nonzeros 0s
+43 rows, 56 cols, 205 nonzeros 0s
+Presolve reductions: rows 43(-172); columns 56(-623); nonzeros 205(-844) 
+
+MIP start solution is feasible: objective value is 1.99410349356
+MIP start solution is feasible in the reduced space: objective value is 0.165273962038
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0 100.00%   0.165273962     0.165273962        0.00%        0      0      0         0     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      0.165273962038
+  Dual bound        0.165273962038
+  Gap               0%
+  P-D integral      0.00
+  Solution status   feasible
+                    0.165273962038 (objective)
+  Timing            0.00
+                    0.00 (Presolve)
+                    0.00 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             0
+  Repair LPs        0
+  LP iterations     0
+status: HighsModelStatus.kOptimal info: 0.16527396203766997 0.16527396203766997 0.0 0.0 count: 679
+solution cost 1.9941034935627255 covered indicator sum 453.0
+{'thresholds': array([0.00291476, 0.        , 0.        , 1.        , 0.        ,
+       0.        , 0.        , 0.        , 0.09801929, 0.        ,
+       0.17201962, 0.00291476, 0.09297498, 0.20683479, 0.        ,
+       0.0744322 , 0.        , 0.00291476, 0.11938939, 0.22168893]), 'details': {'solver': 'HiGHS', 'status': 'Optimal', 'certified_optimal': True, 'objective_total': 1.9941034935627258, 'best_bound': 0.16527396203766997, 'optimality_gap': 0.9171186638149926, 'time_limit': 45, 'wall_time': 0.004298300002119504, 'nodes': 0, 'warm_start_used_as_output': False, 'exploration_count': 453, 'exploration_quota': 450}}
+MIP has 215 rows; 679 cols; 1049 nonzeros; 179 integer variables (179 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e-17, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [4e+02, 4e+02]
+WARNING: Problem has some excessively small costs
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+215 rows, 679 cols, 1049 nonzeros 0s
+195 rows, 82 cols, 315 nonzeros 0s
+61 rows, 60 cols, 237 nonzeros 0s
+43 rows, 56 cols, 205 nonzeros 0s
+Presolve reductions: rows 43(-172); columns 56(-623); nonzeros 205(-844) 
+
+MIP start solution is feasible: objective value is 1.99410349356
+MIP start solution is feasible in the reduced space: objective value is 0.165273962038
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0 100.00%   0.165273962     0.165273962        0.00%        0      0      0         0     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      0.165273962038
+  Dual bound        0.165273962038
+  Gap               0%
+  P-D integral      0.00
+  Solution status   feasible
+                    0.165273962038 (objective)
+  Timing            0.00
+                    0.00 (Presolve)
+                    0.00 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             0
+  Repair LPs        0
+  LP iterations     0
+status: HighsModelStatus.kOptimal info: 0.16527396203766997 0.16527396203766997 0.0 0.0 count: 679
+solution cost 1.9941034935627255 covered indicator sum 453.0
+{'thresholds': array([0.00291476, 0.        , 0.        , 1.        , 0.        ,
+       0.        , 0.        , 0.        , 0.09801929, 0.        ,
+       0.17201962, 0.00291476, 0.09297498, 0.20683479, 0.        ,
+       0.0744322 , 0.        , 0.00291476, 0.11938939, 0.22168893]), 'details': {'solver': 'HiGHS', 'status': 'Optimal', 'certified_optimal': True, 'objective_total': 1.9941034935627258, 'best_bound': 0.16527396203766997, 'optimality_gap': 0.9171186638149926, 'time_limit': 45, 'wall_time': 0.004135799994401168, 'nodes': 0, 'warm_start_used_as_output': False, 'exploration_count': 453, 'exploration_quota': 450}}

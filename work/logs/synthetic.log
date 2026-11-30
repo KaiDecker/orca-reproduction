@@ -1,0 +1,35 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+[data ] s-shape: X(5000, 1) Y(5000, 1) | train=2000 pool=3000
+  epoch   50/500 | pinball loss 0.38012
+  epoch  100/500 | pinball loss 0.37708
+  epoch  150/500 | pinball loss 0.37723
+  epoch  200/500 | pinball loss 0.37663
+  epoch  250/500 | pinball loss 0.37633
+  epoch  300/500 | pinball loss 0.37590
+  epoch  350/500 | pinball loss 0.37607
+  epoch  400/500 | pinball loss 0.37570
+  epoch  450/500 | pinball loss 0.37513
+  epoch  500/500 | pinball loss 0.37507
+[model] trained in 22.3s (final pinball loss 0.37507)
+[sample] K=20 residual matrices in 0.1s
+  [run 0] PCP            coverage=0.904 size=0.5645 (0.0s)
+  [run 0] ORCA-MILP      coverage=0.910 size=0.4841 (61.1s)
+  [run 0] ORCA-LP        coverage=0.918 size=0.4982 (9.4s)
+  [run 0] ORCA-Greedy    coverage=0.912 size=0.5475 (11.1s)
+  [run 0] done in 82.1s
+
+     method  n_runs  coverage  coverage_std  wsc_coverage  size_mean  size_std  runtime_sec  coverage_sem  size_sem
+  ORCA-MILP       1    0.9100           NaN        0.8052     0.4841       NaN      61.1388           NaN       NaN
+    ORCA-LP       1    0.9180           NaN        0.7922     0.4982       NaN       9.3718           NaN       NaN
+ORCA-Greedy       1    0.9120           NaN        0.8207     0.5475       NaN      11.0737           NaN       NaN
+        PCP       1    0.9040           NaN        0.7792     0.5645       NaN       0.0005           NaN       NaN
+
+[done] 104.6s total
+[done] runs    -> results\synthetic\runs__s-shape__K20__cal2000__test1000__alpha0p1__seed0__20261130_191941.csv
+[done] summary -> results\synthetic\summary__s-shape__K20__cal2000__test1000__alpha0p1__seed0__20261130_191941.csv

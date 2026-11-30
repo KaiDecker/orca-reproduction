@@ -1,0 +1,13 @@
+{
+  "dataset": "Fb1",
+  "seed": 24,
+  "method": "DistSplit",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.951,
+  "cond_cover": 0.91,
+  "eff": 18.890542847428936,
+  "runtime_sec": 0.21497240000462625,
+  "calibrate_sec": 0.061249900005350355,
+  "wall_sec": 1.8235438000046997,
+  "peak_mib": 551.96875
+}

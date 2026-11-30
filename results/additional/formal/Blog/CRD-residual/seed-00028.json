@@ -1,0 +1,13 @@
+{
+  "dataset": "Blog",
+  "seed": 28,
+  "method": "CRD-residual",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.902,
+  "cond_cover": 0.725,
+  "eff": 13.62917174741034,
+  "runtime_sec": 0.01345180000498658,
+  "calibrate_sec": 0.012891600003058556,
+  "wall_sec": 3.2387672000040766,
+  "peak_mib": 551.54296875
+}

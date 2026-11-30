@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+recorded-results/
+work/*.lock
+work/*.pid
+work/author-orca/
+work/chr/
+work/pcp/
+work/crd/
+*.temporary*

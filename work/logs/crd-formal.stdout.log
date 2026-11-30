@@ -1,0 +1,187 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Total Weight Sum: 0.5428139355085205
+Blog CRD-residual seed 0: saved in 4.04s
+Total Weight Sum: 0.3884872980062536
+Blog CRD-residual seed 1: saved in 3.76s
+Total Weight Sum: 0.4066051132957592
+Blog CRD-residual seed 2: saved in 3.61s
+Total Weight Sum: 0.3096393108614499
+Blog CRD-residual seed 3: saved in 4.52s
+Total Weight Sum: 0.2719114679865894
+Blog CRD-residual seed 4: saved in 4.57s
+Total Weight Sum: 3.427951144764641
+Blog CRD-residual seed 5: saved in 4.40s
+Total Weight Sum: 2.3270712664193414
+Blog CRD-residual seed 6: saved in 4.42s
+Total Weight Sum: 0.6998130568012312
+Blog CRD-residual seed 7: saved in 3.80s
+Total Weight Sum: 0.44314935384101983
+Blog CRD-residual seed 8: saved in 4.26s
+Total Weight Sum: 0.43077027514952904
+Blog CRD-residual seed 9: saved in 3.70s
+Total Weight Sum: 0.6161343239091213
+Blog CRD-residual seed 10: saved in 3.46s
+Total Weight Sum: 4.199316821239013
+Blog CRD-residual seed 11: saved in 4.47s
+Total Weight Sum: 0.6561913286333368
+Blog CRD-residual seed 12: saved in 5.41s
+Total Weight Sum: 0.3849546914312308
+Blog CRD-residual seed 13: saved in 5.44s
+Total Weight Sum: 1.904901002269217
+Blog CRD-residual seed 14: saved in 1.92s
+Total Weight Sum: 0.40791129964102363
+Blog CRD-residual seed 15: saved in 5.24s
+Total Weight Sum: 2.2315408791444185
+Blog CRD-residual seed 16: saved in 3.10s
+Total Weight Sum: 3.7175643906311207
+Blog CRD-residual seed 17: saved in 4.13s
+Total Weight Sum: 0.46429938704167184
+Blog CRD-residual seed 18: saved in 4.84s
+Total Weight Sum: 0.5691506233169242
+Blog CRD-residual seed 19: saved in 4.05s
+Total Weight Sum: 1.4165916013148518
+Blog CRD-residual seed 20: saved in 4.56s
+Total Weight Sum: 0.327997637549117
+Blog CRD-residual seed 21: saved in 3.15s
+Total Weight Sum: 0.4116396577087781
+Blog CRD-residual seed 22: saved in 3.53s
+Total Weight Sum: 0.4135754324942887
+Blog CRD-residual seed 23: saved in 4.12s
+Total Weight Sum: 0.4322886976964209
+Blog CRD-residual seed 24: saved in 4.27s
+Total Weight Sum: 0.39619461362048863
+Blog CRD-residual seed 25: saved in 3.81s
+Total Weight Sum: 0.40491088040951945
+Blog CRD-residual seed 26: saved in 4.12s
+Total Weight Sum: 0.3393274881187896
+Blog CRD-residual seed 27: saved in 3.96s
+Total Weight Sum: 3.68526657189007
+Blog CRD-residual seed 28: saved in 3.24s
+Total Weight Sum: 0.7241186836116517
+Blog CRD-residual seed 29: saved in 2.01s
+Total Weight Sum: 0.6270160737062191
+Fb1 CRD-residual seed 0: saved in 1.80s
+Total Weight Sum: 2.552672029795754
+Fb1 CRD-residual seed 1: saved in 1.49s
+Total Weight Sum: 0.9893857742169732
+Fb1 CRD-residual seed 2: saved in 1.98s
+Total Weight Sum: 0.7003615854704145
+Fb1 CRD-residual seed 3: saved in 2.38s
+Total Weight Sum: 2.4675329650420306
+Fb1 CRD-residual seed 4: saved in 1.45s
+Total Weight Sum: 0.48111207547958434
+Fb1 CRD-residual seed 5: saved in 1.85s
+Total Weight Sum: 0.7271833614995528
+Fb1 CRD-residual seed 6: saved in 1.56s
+Total Weight Sum: 0.5991628029554167
+Fb1 CRD-residual seed 7: saved in 1.56s
+Total Weight Sum: 1.5930199085172079
+Fb1 CRD-residual seed 8: saved in 2.35s
+Total Weight Sum: 0.3034993944596461
+Fb1 CRD-residual seed 9: saved in 1.59s
+Total Weight Sum: 0.20187412022212065
+Fb1 CRD-residual seed 10: saved in 1.39s
+Total Weight Sum: 0.6376580486440683
+Fb1 CRD-residual seed 11: saved in 1.38s
+Total Weight Sum: 1.7346313177360242
+Fb1 CRD-residual seed 12: saved in 2.00s
+Total Weight Sum: 2.2603260930271296
+Fb1 CRD-residual seed 13: saved in 1.68s
+Total Weight Sum: 0.7444352981168565
+Fb1 CRD-residual seed 14: saved in 2.25s
+Total Weight Sum: 0.33281378823074903
+Fb1 CRD-residual seed 15: saved in 1.60s
+Total Weight Sum: 0.42841345493252825
+Fb1 CRD-residual seed 16: saved in 2.09s
+Total Weight Sum: 0.42472510501456484
+Fb1 CRD-residual seed 17: saved in 1.54s
+Total Weight Sum: 0.6532848974850589
+Fb1 CRD-residual seed 18: saved in 1.47s
+Total Weight Sum: 0.668728143546521
+Fb1 CRD-residual seed 19: saved in 1.50s
+Total Weight Sum: 0.4935648510114929
+Fb1 CRD-residual seed 20: saved in 1.96s
+Total Weight Sum: 0.3891325990690926
+Fb1 CRD-residual seed 21: saved in 1.67s
+Total Weight Sum: 2.9992844225280817
+Fb1 CRD-residual seed 22: saved in 1.75s
+Total Weight Sum: 0.615137768166336
+Fb1 CRD-residual seed 23: saved in 2.10s
+Total Weight Sum: 2.7084217457320205
+Fb1 CRD-residual seed 24: saved in 1.34s
+Total Weight Sum: 0.6136339029113379
+Fb1 CRD-residual seed 25: saved in 1.90s
+Total Weight Sum: 0.49629671781787976
+Fb1 CRD-residual seed 26: saved in 2.00s
+Total Weight Sum: 0.47501221624861223
+Fb1 CRD-residual seed 27: saved in 1.95s
+Total Weight Sum: 0.2207317317355338
+Fb1 CRD-residual seed 28: saved in 2.00s
+Total Weight Sum: 0.3791088770473374
+Fb1 CRD-residual seed 29: saved in 2.18s
+Total Weight Sum: 0.8942424182206294
+Fb2 CRD-residual seed 0: saved in 3.05s
+Total Weight Sum: 0.3996016357156413
+Fb2 CRD-residual seed 1: saved in 3.68s
+Total Weight Sum: 0.6249942735839643
+Fb2 CRD-residual seed 2: saved in 2.24s
+Total Weight Sum: 0.3972703126366334
+Fb2 CRD-residual seed 3: saved in 1.88s
+Total Weight Sum: 0.2697099070252039
+Fb2 CRD-residual seed 4: saved in 1.98s
+Total Weight Sum: 0.33866099495406565
+Fb2 CRD-residual seed 5: saved in 2.38s
+Total Weight Sum: 2.2649415617116824
+Fb2 CRD-residual seed 6: saved in 2.16s
+Total Weight Sum: 0.5323956660837148
+Fb2 CRD-residual seed 7: saved in 2.11s
+Total Weight Sum: 0.3443255622677245
+Fb2 CRD-residual seed 8: saved in 2.66s
+Total Weight Sum: 0.7166161665448495
+Fb2 CRD-residual seed 9: saved in 3.15s
+Total Weight Sum: 0.6598999421962036
+Fb2 CRD-residual seed 10: saved in 2.00s
+Total Weight Sum: 1.9660872327071213
+Fb2 CRD-residual seed 11: saved in 2.55s
+Total Weight Sum: 0.6431069841491636
+Fb2 CRD-residual seed 12: saved in 3.10s
+Total Weight Sum: 0.4933663488905006
+Fb2 CRD-residual seed 13: saved in 3.18s
+Total Weight Sum: 0.5946523118144347
+Fb2 CRD-residual seed 14: saved in 2.75s
+Total Weight Sum: 0.5980896771070646
+Fb2 CRD-residual seed 15: saved in 2.85s
+Total Weight Sum: 0.7581935740296429
+Fb2 CRD-residual seed 16: saved in 2.05s
+Total Weight Sum: 1.0524679482990664
+Fb2 CRD-residual seed 17: saved in 2.03s
+Total Weight Sum: 2.1866316187176054
+Fb2 CRD-residual seed 18: saved in 2.20s
+Total Weight Sum: 0.7333795589682772
+Fb2 CRD-residual seed 19: saved in 2.97s
+Total Weight Sum: 0.506450816115021
+Fb2 CRD-residual seed 20: saved in 3.51s
+Total Weight Sum: 0.365911097682502
+Fb2 CRD-residual seed 21: saved in 3.70s
+Total Weight Sum: 0.629921709402821
+Fb2 CRD-residual seed 22: saved in 3.07s
+Total Weight Sum: 0.5266712442919862
+Fb2 CRD-residual seed 23: saved in 2.06s
+Total Weight Sum: 0.6726511488929005
+Fb2 CRD-residual seed 24: saved in 2.07s
+Total Weight Sum: 2.849552063143947
+Fb2 CRD-residual seed 25: saved in 2.22s
+Total Weight Sum: 0.6367486956737851
+Fb2 CRD-residual seed 26: saved in 1.93s
+Total Weight Sum: 0.7397019815935423
+Fb2 CRD-residual seed 27: saved in 1.90s
+Total Weight Sum: 0.9449743108104325
+Fb2 CRD-residual seed 28: saved in 1.90s
+Total Weight Sum: 0.35205963704815035
+Fb2 CRD-residual seed 29: saved in 1.30s

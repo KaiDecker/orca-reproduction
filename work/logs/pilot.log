@@ -1,0 +1,39 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Blog (52397, 280), raw response [0.0, 1424.0]
+Blog seed 10000 (pilot)
+  QRF fit 47.8s
+  QRF prediction 6.8s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 58.2s; process peak 576 MiB
+Fb1 (40948, 53), raw response [0.0, 1305.0]
+Fb1 seed 10000 (pilot)
+  QRF fit 7.8s
+  QRF prediction 4.0s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 15.7s; process peak 576 MiB
+Fb2 (81311, 53), raw response [0.0, 1966.0]
+Fb2 seed 10000 (pilot)
+  QRF fit 19.7s
+  QRF prediction 5.2s
+  PCP ready
+  PCP-1000 ready
+  ORCA-MILP ready
+  ORCA-LP ready
+  ORCA-Greedy ready
+  saved in 28.5s; process peak 576 MiB

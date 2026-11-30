@@ -1,0 +1,13 @@
+{
+  "dataset": "Fb1",
+  "seed": 19,
+  "method": "CQR2",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.944,
+  "cond_cover": 0.9090909090909091,
+  "eff": 13.949542181879142,
+  "runtime_sec": 0.0004523999959928915,
+  "calibrate_sec": 0.0003958999950555153,
+  "wall_sec": 1.6749104999980773,
+  "peak_mib": 551.96875
+}

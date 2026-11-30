@@ -1,0 +1,13 @@
+{
+  "dataset": "Fb1",
+  "seed": 13,
+  "method": "CHR",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.918,
+  "cond_cover": 0.8634146341463415,
+  "eff": 11.452387387387386,
+  "runtime_sec": 9.352569900001981,
+  "calibrate_sec": 2.6292086000030395,
+  "wall_sec": 11.61971210000047,
+  "peak_mib": 551.96875
+}

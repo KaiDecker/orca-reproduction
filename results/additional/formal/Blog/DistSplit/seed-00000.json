@@ -1,0 +1,13 @@
+{
+  "dataset": "Blog",
+  "seed": 0,
+  "method": "DistSplit",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.953,
+  "cond_cover": 0.9,
+  "eff": 15.894695021233716,
+  "runtime_sec": 0.4542453000030946,
+  "calibrate_sec": 0.12381689999892842,
+  "wall_sec": 4.37025580000045,
+  "peak_mib": 551.96875
+}

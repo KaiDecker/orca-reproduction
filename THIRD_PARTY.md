@@ -1,0 +1,16 @@
+# Third-party materials and publication review
+
+| Material | Terms and treatment |
+| --- | --- |
+| ORCA by Minxing Zheng and Shixiang Zhu | MIT. The runner retrieves the pinned public checkout. [Source](https://github.com/Minxing-Zheng/ORCA/tree/596d98b2a6668467cba43181ef14be4e888e7b85) · [Notice](licenses/author-orca-MIT.txt) |
+| PCP by Zhendong Wang and collaborators | MIT. The optional DistSplit adapter uses the pinned external checkout. [Source](https://github.com/Zhendong-Wang/Probabilistic-Conformal-Prediction/tree/54a31cbfe0c87182cbc4351f1d12a59a65452a40) · [Notice](licenses/pcp-MIT.txt) |
+| CHR by Matteo Sesia and Yaniv Romano | The pinned tree has no identified redistribution license. The CHR runner fetches the external checkout and calls its unchanged interval search. The archived numerical results are outputs of the experiment. [Source](https://github.com/msesia/chr/tree/4f02607f2c7f35237b4e042132db9a6404294b04) |
+| CRD by Renukanandan Tumu and Matthew Cleaveland | MIT. The adapter uses an external pinned checkout. [Source](https://github.com/nandantumu/conformal_region_designer/tree/47ff4f5183b3a4299c8ee554feb03980c1461b36) · [Notice](licenses/crd-MIT.txt) |
+| R2CCP by Etash Kumar Guha and collaborators | MIT. The release contains measurements for a reference-sized model from the resource probe. [Source](https://github.com/etashguha/R2CCP/tree/9d822b5bf3d24efe75a92f849bfc4005454d7931) · [Notice](licenses/r2ccp-MIT.txt) |
+| BlogFeedback | Krisztian Buza (2014), UCI Machine Learning Repository, DOI 10.24432/C58S3F. UCI lists CC BY 4.0. [Dataset and terms](https://archive.ics.uci.edu/dataset/304/blogfeedback) |
+| Facebook Comment Volume | Kamaljot Singh (2016), UCI Machine Learning Repository, DOI 10.24432/C5Q886. UCI lists CC BY 4.0. [Dataset and terms](https://archive.ics.uci.edu/dataset/363/facebook%2Bcomment%2Bvolume%2Bdataset) |
+| Paper and challenge materials | Linked to the publisher and challenge owner. The cited results appear with provenance for comparison. [Paper](https://arxiv.org/abs/2410.13735v3) · [Challenge record](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/raw/8187c351d8201824c2e606d9fb8e299b4709a98c/site/p/2410.13735.json) |
+
+The cache is an adaptation of the cited UCI datasets and is shared under CC BY 4.0 with the attributions above. Each NPZ contains integer indices of held-out rows in the public source order, fitted quantile arrays and, where present, numeric timings. The release obtains raw feature and target rows by downloading the pin-verified archives. The top-level MIT license covers the original reproduction software. External packages are installed from their original distributions and maintain their respective licenses. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The log manifest identifies each original log and its published form by SHA-256 and records workspace-path substitutions. Redaction preserves the numeric output, error lines and diagnostic context. The allowlisted trace contains event types, roles and call pairings. The release excludes the unredacted session, raw dataset archives, local runtime files, credentials, and third-party source checkouts. [Log manifest](work/logs/manifest.json)

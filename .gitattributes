@@ -1,0 +1,7 @@
+# Checkpoint signatures cover the exact bytes of these input files.
+scripts/reproduce.py -text
+scripts/allocation.py -text
+scripts/data_qrf.py -text
+DATA_MANIFEST.json -text
+*.npz binary
+*.png binary

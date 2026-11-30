@@ -1,0 +1,13 @@
+{
+  "dataset": "Blog",
+  "seed": 23,
+  "method": "CHR",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.894,
+  "cond_cover": 0.785,
+  "eff": 11.316452452452452,
+  "runtime_sec": 12.127370199996221,
+  "calibrate_sec": 3.957680400002573,
+  "wall_sec": 15.746433499996783,
+  "peak_mib": 551.96875
+}

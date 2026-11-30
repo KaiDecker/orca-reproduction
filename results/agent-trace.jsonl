@@ -1,0 +1,377 @@
+{"kind": "trace_metadata", "source": "Codex local session", "source_snapshot_sha256": "83d959f44fbb73542513a87f6a321db7e9e266c09e4a9bf7572f73558594d5dc", "events": 376, "mode": "redacted event sequence"}
+{"event": 1, "kind": "task_started"}
+{"event": 2, "kind": "message", "role": "user", "content_redacted": true}
+{"event": 3, "kind": "message", "role": "user", "content_redacted": true}
+{"event": 4, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 5, "kind": "tool_call", "tool": "exec", "call": 1, "content_redacted": true}
+{"event": 6, "kind": "tool_result", "call": 1, "content_redacted": true}
+{"event": 7, "kind": "tool_call", "tool": "exec", "call": 2, "content_redacted": true}
+{"event": 8, "kind": "tool_result", "call": 2, "content_redacted": true}
+{"event": 9, "kind": "tool_call", "tool": "exec", "call": 3, "content_redacted": true}
+{"event": 10, "kind": "tool_result", "call": 3, "content_redacted": true}
+{"event": 11, "kind": "tool_call", "tool": "exec", "call": 4, "content_redacted": true}
+{"event": 12, "kind": "tool_result", "call": 4, "content_redacted": true}
+{"event": 13, "kind": "tool_call", "tool": "exec", "call": 5, "content_redacted": true}
+{"event": 14, "kind": "tool_result", "call": 5, "content_redacted": true}
+{"event": 15, "kind": "tool_call", "tool": "exec", "call": 6, "content_redacted": true}
+{"event": 16, "kind": "tool_result", "call": 6, "content_redacted": true}
+{"event": 17, "kind": "tool_call", "tool": "wait", "call": 7, "content_redacted": true}
+{"event": 18, "kind": "tool_result", "call": 7, "content_redacted": true}
+{"event": 19, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 20, "kind": "tool_call", "tool": "exec", "call": 8, "content_redacted": true}
+{"event": 21, "kind": "tool_result", "call": 8, "content_redacted": true}
+{"event": 22, "kind": "tool_call", "tool": "wait", "call": 9, "content_redacted": true}
+{"event": 23, "kind": "tool_result", "call": 9, "content_redacted": true}
+{"event": 24, "kind": "tool_call", "tool": "exec", "call": 10, "content_redacted": true}
+{"event": 25, "kind": "tool_result", "call": 10, "content_redacted": true}
+{"event": 26, "kind": "tool_call", "tool": "exec", "call": 11, "content_redacted": true}
+{"event": 27, "kind": "tool_result", "call": 11, "content_redacted": true}
+{"event": 28, "kind": "tool_call", "tool": "exec", "call": 12, "content_redacted": true}
+{"event": 29, "kind": "tool_result", "call": 12, "content_redacted": true}
+{"event": 30, "kind": "tool_call", "tool": "exec", "call": 13, "content_redacted": true}
+{"event": 31, "kind": "tool_result", "call": 13, "content_redacted": true}
+{"event": 32, "kind": "tool_call", "tool": "wait", "call": 14, "content_redacted": true}
+{"event": 33, "kind": "tool_result", "call": 14, "content_redacted": true}
+{"event": 34, "kind": "tool_call", "tool": "exec", "call": 15, "content_redacted": true}
+{"event": 35, "kind": "tool_result", "call": 15, "content_redacted": true}
+{"event": 36, "kind": "tool_call", "tool": "exec", "call": 16, "content_redacted": true}
+{"event": 37, "kind": "tool_result", "call": 16, "content_redacted": true}
+{"event": 38, "kind": "tool_call", "tool": "exec", "call": 17, "content_redacted": true}
+{"event": 39, "kind": "tool_result", "call": 17, "content_redacted": true}
+{"event": 40, "kind": "tool_call", "tool": "wait", "call": 18, "content_redacted": true}
+{"event": 41, "kind": "tool_result", "call": 18, "content_redacted": true}
+{"event": 42, "kind": "tool_call", "tool": "exec", "call": 19, "content_redacted": true}
+{"event": 43, "kind": "tool_result", "call": 19, "content_redacted": true}
+{"event": 44, "kind": "tool_call", "tool": "exec", "call": 20, "content_redacted": true}
+{"event": 45, "kind": "tool_result", "call": 20, "content_redacted": true}
+{"event": 46, "kind": "tool_call", "tool": "exec", "call": 21, "content_redacted": true}
+{"event": 47, "kind": "tool_result", "call": 21, "content_redacted": true}
+{"event": 48, "kind": "tool_call", "tool": "exec", "call": 22, "content_redacted": true}
+{"event": 49, "kind": "tool_result", "call": 22, "content_redacted": true}
+{"event": 50, "kind": "tool_call", "tool": "exec", "call": 23, "content_redacted": true}
+{"event": 51, "kind": "tool_result", "call": 23, "content_redacted": true}
+{"event": 52, "kind": "tool_call", "tool": "wait", "call": 24, "content_redacted": true}
+{"event": 53, "kind": "tool_result", "call": 24, "content_redacted": true}
+{"event": 54, "kind": "tool_call", "tool": "exec", "call": 25, "content_redacted": true}
+{"event": 55, "kind": "tool_result", "call": 25, "content_redacted": true}
+{"event": 56, "kind": "tool_call", "tool": "exec", "call": 26, "content_redacted": true}
+{"event": 57, "kind": "tool_result", "call": 26, "content_redacted": true}
+{"event": 58, "kind": "tool_call", "tool": "exec", "call": 27, "content_redacted": true}
+{"event": 59, "kind": "tool_result", "call": 27, "content_redacted": true}
+{"event": 60, "kind": "tool_call", "tool": "exec", "call": 28, "content_redacted": true}
+{"event": 61, "kind": "tool_result", "call": 28, "content_redacted": true}
+{"event": 62, "kind": "tool_call", "tool": "exec", "call": 29, "content_redacted": true}
+{"event": 63, "kind": "tool_result", "call": 29, "content_redacted": true}
+{"event": 64, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 65, "kind": "tool_call", "tool": "exec", "call": 30, "content_redacted": true}
+{"event": 66, "kind": "tool_result", "call": 30, "content_redacted": true}
+{"event": 67, "kind": "tool_call", "tool": "exec", "call": 31, "content_redacted": true}
+{"event": 68, "kind": "tool_result", "call": 31, "content_redacted": true}
+{"event": 69, "kind": "tool_call", "tool": "wait", "call": 32, "content_redacted": true}
+{"event": 70, "kind": "tool_result", "call": 32, "content_redacted": true}
+{"event": 71, "kind": "tool_call", "tool": "exec", "call": 33, "content_redacted": true}
+{"event": 72, "kind": "tool_result", "call": 33, "content_redacted": true}
+{"event": 73, "kind": "tool_call", "tool": "wait", "call": 34, "content_redacted": true}
+{"event": 74, "kind": "tool_result", "call": 34, "content_redacted": true}
+{"event": 75, "kind": "tool_call", "tool": "exec", "call": 35, "content_redacted": true}
+{"event": 76, "kind": "tool_result", "call": 35, "content_redacted": true}
+{"event": 77, "kind": "tool_call", "tool": "wait", "call": 36, "content_redacted": true}
+{"event": 78, "kind": "tool_result", "call": 36, "content_redacted": true}
+{"event": 79, "kind": "tool_call", "tool": "exec", "call": 37, "content_redacted": true}
+{"event": 80, "kind": "tool_result", "call": 37, "content_redacted": true}
+{"event": 81, "kind": "tool_call", "tool": "exec", "call": 38, "content_redacted": true}
+{"event": 82, "kind": "tool_result", "call": 38, "content_redacted": true}
+{"event": 83, "kind": "tool_call", "tool": "exec", "call": 39, "content_redacted": true}
+{"event": 84, "kind": "tool_result", "call": 39, "content_redacted": true}
+{"event": 85, "kind": "tool_call", "tool": "exec", "call": 40, "content_redacted": true}
+{"event": 86, "kind": "tool_result", "call": 40, "content_redacted": true}
+{"event": 87, "kind": "tool_call", "tool": "wait", "call": 41, "content_redacted": true}
+{"event": 88, "kind": "tool_result", "call": 41, "content_redacted": true}
+{"event": 89, "kind": "tool_call", "tool": "exec", "call": 42, "content_redacted": true}
+{"event": 90, "kind": "tool_result", "call": 42, "content_redacted": true}
+{"event": 91, "kind": "tool_call", "tool": "exec", "call": 43, "content_redacted": true}
+{"event": 92, "kind": "tool_result", "call": 43, "content_redacted": true}
+{"event": 93, "kind": "tool_call", "tool": "exec", "call": 44, "content_redacted": true}
+{"event": 94, "kind": "tool_result", "call": 44, "content_redacted": true}
+{"event": 95, "kind": "tool_call", "tool": "wait", "call": 45, "content_redacted": true}
+{"event": 96, "kind": "tool_result", "call": 45, "content_redacted": true}
+{"event": 97, "kind": "tool_call", "tool": "exec", "call": 46, "content_redacted": true}
+{"event": 98, "kind": "tool_result", "call": 46, "content_redacted": true}
+{"event": 99, "kind": "tool_call", "tool": "exec", "call": 47, "content_redacted": true}
+{"event": 100, "kind": "tool_result", "call": 47, "content_redacted": true}
+{"event": 101, "kind": "tool_call", "tool": "exec", "call": 48, "content_redacted": true}
+{"event": 102, "kind": "tool_result", "call": 48, "content_redacted": true}
+{"event": 103, "kind": "tool_call", "tool": "exec", "call": 49, "content_redacted": true}
+{"event": 104, "kind": "tool_result", "call": 49, "content_redacted": true}
+{"event": 105, "kind": "tool_call", "tool": "exec", "call": 50, "content_redacted": true}
+{"event": 106, "kind": "tool_result", "call": 50, "content_redacted": true}
+{"event": 107, "kind": "tool_call", "tool": "exec", "call": 51, "content_redacted": true}
+{"event": 108, "kind": "tool_result", "call": 51, "content_redacted": true}
+{"event": 109, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 110, "kind": "tool_call", "tool": "exec", "call": 52, "content_redacted": true}
+{"event": 111, "kind": "tool_result", "call": 52, "content_redacted": true}
+{"event": 112, "kind": "tool_call", "tool": "exec", "call": 53, "content_redacted": true}
+{"event": 113, "kind": "tool_result", "call": 53, "content_redacted": true}
+{"event": 114, "kind": "tool_call", "tool": "exec", "call": 54, "content_redacted": true}
+{"event": 115, "kind": "tool_result", "call": 54, "content_redacted": true}
+{"event": 116, "kind": "tool_call", "tool": "wait", "call": 55, "content_redacted": true}
+{"event": 117, "kind": "tool_result", "call": 55, "content_redacted": true}
+{"event": 118, "kind": "tool_call", "tool": "exec", "call": 56, "content_redacted": true}
+{"event": 119, "kind": "tool_result", "call": 56, "content_redacted": true}
+{"event": 120, "kind": "tool_call", "tool": "wait", "call": 57, "content_redacted": true}
+{"event": 121, "kind": "tool_result", "call": 57, "content_redacted": true}
+{"event": 122, "kind": "tool_call", "tool": "exec", "call": 58, "content_redacted": true}
+{"event": 123, "kind": "tool_result", "call": 58, "content_redacted": true}
+{"event": 124, "kind": "tool_call", "tool": "wait", "call": 59, "content_redacted": true}
+{"event": 125, "kind": "tool_result", "call": 59, "content_redacted": true}
+{"event": 126, "kind": "tool_call", "tool": "exec", "call": 60, "content_redacted": true}
+{"event": 127, "kind": "tool_result", "call": 60, "content_redacted": true}
+{"event": 128, "kind": "tool_call", "tool": "exec", "call": 61, "content_redacted": true}
+{"event": 129, "kind": "tool_result", "call": 61, "content_redacted": true}
+{"event": 130, "kind": "tool_call", "tool": "exec", "call": 62, "content_redacted": true}
+{"event": 131, "kind": "tool_result", "call": 62, "content_redacted": true}
+{"event": 132, "kind": "tool_call", "tool": "wait", "call": 63, "content_redacted": true}
+{"event": 133, "kind": "tool_result", "call": 63, "content_redacted": true}
+{"event": 134, "kind": "tool_call", "tool": "exec", "call": 64, "content_redacted": true}
+{"event": 135, "kind": "tool_result", "call": 64, "content_redacted": true}
+{"event": 136, "kind": "tool_call", "tool": "wait", "call": 65, "content_redacted": true}
+{"event": 137, "kind": "tool_result", "call": 65, "content_redacted": true}
+{"event": 138, "kind": "tool_call", "tool": "exec", "call": 66, "content_redacted": true}
+{"event": 139, "kind": "tool_result", "call": 66, "content_redacted": true}
+{"event": 140, "kind": "tool_call", "tool": "exec", "call": 67, "content_redacted": true}
+{"event": 141, "kind": "tool_result", "call": 67, "content_redacted": true}
+{"event": 142, "kind": "tool_call", "tool": "exec", "call": 68, "content_redacted": true}
+{"event": 143, "kind": "tool_result", "call": 68, "content_redacted": true}
+{"event": 144, "kind": "tool_call", "tool": "exec", "call": 69, "content_redacted": true}
+{"event": 145, "kind": "tool_result", "call": 69, "content_redacted": true}
+{"event": 146, "kind": "tool_call", "tool": "wait", "call": 70, "content_redacted": true}
+{"event": 147, "kind": "tool_result", "call": 70, "content_redacted": true}
+{"event": 148, "kind": "tool_call", "tool": "exec", "call": 71, "content_redacted": true}
+{"event": 149, "kind": "tool_result", "call": 71, "content_redacted": true}
+{"event": 150, "kind": "tool_call", "tool": "exec", "call": 72, "content_redacted": true}
+{"event": 151, "kind": "tool_result", "call": 72, "content_redacted": true}
+{"event": 152, "kind": "tool_call", "tool": "wait", "call": 73, "content_redacted": true}
+{"event": 153, "kind": "tool_result", "call": 73, "content_redacted": true}
+{"event": 154, "kind": "tool_call", "tool": "exec", "call": 74, "content_redacted": true}
+{"event": 155, "kind": "tool_result", "call": 74, "content_redacted": true}
+{"event": 156, "kind": "tool_call", "tool": "exec", "call": 75, "content_redacted": true}
+{"event": 157, "kind": "tool_result", "call": 75, "content_redacted": true}
+{"event": 158, "kind": "tool_call", "tool": "exec", "call": 76, "content_redacted": true}
+{"event": 159, "kind": "tool_result", "call": 76, "content_redacted": true}
+{"event": 160, "kind": "tool_call", "tool": "exec", "call": 77, "content_redacted": true}
+{"event": 161, "kind": "tool_result", "call": 77, "content_redacted": true}
+{"event": 162, "kind": "tool_call", "tool": "wait", "call": 78, "content_redacted": true}
+{"event": 163, "kind": "tool_result", "call": 78, "content_redacted": true}
+{"event": 164, "kind": "tool_call", "tool": "exec", "call": 79, "content_redacted": true}
+{"event": 165, "kind": "tool_result", "call": 79, "content_redacted": true}
+{"event": 166, "kind": "tool_call", "tool": "exec", "call": 80, "content_redacted": true}
+{"event": 167, "kind": "tool_result", "call": 80, "content_redacted": true}
+{"event": 168, "kind": "tool_call", "tool": "exec", "call": 81, "content_redacted": true}
+{"event": 169, "kind": "tool_result", "call": 81, "content_redacted": true}
+{"event": 170, "kind": "tool_call", "tool": "exec", "call": 82, "content_redacted": true}
+{"event": 171, "kind": "tool_result", "call": 82, "content_redacted": true}
+{"event": 172, "kind": "tool_call", "tool": "exec", "call": 83, "content_redacted": true}
+{"event": 173, "kind": "tool_result", "call": 83, "content_redacted": true}
+{"event": 174, "kind": "tool_call", "tool": "wait", "call": 84, "content_redacted": true}
+{"event": 175, "kind": "tool_result", "call": 84, "content_redacted": true}
+{"event": 176, "kind": "tool_call", "tool": "exec", "call": 85, "content_redacted": true}
+{"event": 177, "kind": "tool_result", "call": 85, "content_redacted": true}
+{"event": 178, "kind": "tool_call", "tool": "exec", "call": 86, "content_redacted": true}
+{"event": 179, "kind": "tool_result", "call": 86, "content_redacted": true}
+{"event": 180, "kind": "tool_call", "tool": "exec", "call": 87, "content_redacted": true}
+{"event": 181, "kind": "tool_result", "call": 87, "content_redacted": true}
+{"event": 182, "kind": "tool_call", "tool": "exec", "call": 88, "content_redacted": true}
+{"event": 183, "kind": "tool_result", "call": 88, "content_redacted": true}
+{"event": 184, "kind": "tool_call", "tool": "wait", "call": 89, "content_redacted": true}
+{"event": 185, "kind": "tool_result", "call": 89, "content_redacted": true}
+{"event": 186, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 187, "kind": "tool_call", "tool": "exec", "call": 90, "content_redacted": true}
+{"event": 188, "kind": "tool_result", "call": 90, "content_redacted": true}
+{"event": 189, "kind": "tool_call", "tool": "wait", "call": 91, "content_redacted": true}
+{"event": 190, "kind": "tool_result", "call": 91, "content_redacted": true}
+{"event": 191, "kind": "tool_call", "tool": "exec", "call": 92, "content_redacted": true}
+{"event": 192, "kind": "tool_result", "call": 92, "content_redacted": true}
+{"event": 193, "kind": "tool_call", "tool": "exec", "call": 93, "content_redacted": true}
+{"event": 194, "kind": "tool_result", "call": 93, "content_redacted": true}
+{"event": 195, "kind": "tool_call", "tool": "exec", "call": 94, "content_redacted": true}
+{"event": 196, "kind": "tool_result", "call": 94, "content_redacted": true}
+{"event": 197, "kind": "tool_call", "tool": "exec", "call": 95, "content_redacted": true}
+{"event": 198, "kind": "tool_result", "call": 95, "content_redacted": true}
+{"event": 199, "kind": "tool_call", "tool": "exec", "call": 96, "content_redacted": true}
+{"event": 200, "kind": "tool_result", "call": 96, "content_redacted": true}
+{"event": 201, "kind": "tool_call", "tool": "wait", "call": 97, "content_redacted": true}
+{"event": 202, "kind": "tool_result", "call": 97, "content_redacted": true}
+{"event": 203, "kind": "tool_call", "tool": "exec", "call": 98, "content_redacted": true}
+{"event": 204, "kind": "tool_result", "call": 98, "content_redacted": true}
+{"event": 205, "kind": "tool_call", "tool": "exec", "call": 99, "content_redacted": true}
+{"event": 206, "kind": "tool_result", "call": 99, "content_redacted": true}
+{"event": 207, "kind": "tool_call", "tool": "wait", "call": 100, "content_redacted": true}
+{"event": 208, "kind": "tool_result", "call": 100, "content_redacted": true}
+{"event": 209, "kind": "tool_call", "tool": "exec", "call": 101, "content_redacted": true}
+{"event": 210, "kind": "tool_result", "call": 101, "content_redacted": true}
+{"event": 211, "kind": "tool_call", "tool": "exec", "call": 102, "content_redacted": true}
+{"event": 212, "kind": "tool_result", "call": 102, "content_redacted": true}
+{"event": 213, "kind": "tool_call", "tool": "wait", "call": 103, "content_redacted": true}
+{"event": 214, "kind": "tool_result", "call": 103, "content_redacted": true}
+{"event": 215, "kind": "tool_call", "tool": "exec", "call": 104, "content_redacted": true}
+{"event": 216, "kind": "tool_result", "call": 104, "content_redacted": true}
+{"event": 217, "kind": "tool_call", "tool": "wait", "call": 105, "content_redacted": true}
+{"event": 218, "kind": "tool_result", "call": 105, "content_redacted": true}
+{"event": 219, "kind": "tool_call", "tool": "exec", "call": 106, "content_redacted": true}
+{"event": 220, "kind": "tool_result", "call": 106, "content_redacted": true}
+{"event": 221, "kind": "tool_call", "tool": "exec", "call": 107, "content_redacted": true}
+{"event": 222, "kind": "tool_result", "call": 107, "content_redacted": true}
+{"event": 223, "kind": "tool_call", "tool": "exec", "call": 108, "content_redacted": true}
+{"event": 224, "kind": "tool_result", "call": 108, "content_redacted": true}
+{"event": 225, "kind": "tool_call", "tool": "wait", "call": 109, "content_redacted": true}
+{"event": 226, "kind": "tool_result", "call": 109, "content_redacted": true}
+{"event": 227, "kind": "tool_call", "tool": "exec", "call": 110, "content_redacted": true}
+{"event": 228, "kind": "tool_result", "call": 110, "content_redacted": true}
+{"event": 229, "kind": "tool_call", "tool": "exec", "call": 111, "content_redacted": true}
+{"event": 230, "kind": "tool_result", "call": 111, "content_redacted": true}
+{"event": 231, "kind": "tool_call", "tool": "exec", "call": 112, "content_redacted": true}
+{"event": 232, "kind": "tool_result", "call": 112, "content_redacted": true}
+{"event": 233, "kind": "tool_call", "tool": "exec", "call": 113, "content_redacted": true}
+{"event": 234, "kind": "tool_result", "call": 113, "content_redacted": true}
+{"event": 235, "kind": "tool_call", "tool": "exec", "call": 114, "content_redacted": true}
+{"event": 236, "kind": "tool_result", "call": 114, "content_redacted": true}
+{"event": 237, "kind": "tool_call", "tool": "exec", "call": 115, "content_redacted": true}
+{"event": 238, "kind": "tool_result", "call": 115, "content_redacted": true}
+{"event": 239, "kind": "tool_call", "tool": "exec", "call": 116, "content_redacted": true}
+{"event": 240, "kind": "tool_result", "call": 116, "content_redacted": true}
+{"event": 241, "kind": "tool_call", "tool": "wait", "call": 117, "content_redacted": true}
+{"event": 242, "kind": "tool_result", "call": 117, "content_redacted": true}
+{"event": 243, "kind": "tool_call", "tool": "exec", "call": 118, "content_redacted": true}
+{"event": 244, "kind": "tool_result", "call": 118, "content_redacted": true}
+{"event": 245, "kind": "tool_call", "tool": "exec", "call": 119, "content_redacted": true}
+{"event": 246, "kind": "tool_result", "call": 119, "content_redacted": true}
+{"event": 247, "kind": "tool_call", "tool": "exec", "call": 120, "content_redacted": true}
+{"event": 248, "kind": "tool_result", "call": 120, "content_redacted": true}
+{"event": 249, "kind": "tool_call", "tool": "exec", "call": 121, "content_redacted": true}
+{"event": 250, "kind": "tool_result", "call": 121, "content_redacted": true}
+{"event": 251, "kind": "tool_call", "tool": "sleep", "call": 122, "content_redacted": true}
+{"event": 252, "kind": "tool_result", "call": 122, "content_redacted": true}
+{"event": 253, "kind": "tool_call", "tool": "exec", "call": 123, "content_redacted": true}
+{"event": 254, "kind": "tool_result", "call": 123, "content_redacted": true}
+{"event": 255, "kind": "tool_call", "tool": "exec", "call": 124, "content_redacted": true}
+{"event": 256, "kind": "tool_result", "call": 124, "content_redacted": true}
+{"event": 257, "kind": "tool_call", "tool": "exec", "call": 125, "content_redacted": true}
+{"event": 258, "kind": "tool_result", "call": 125, "content_redacted": true}
+{"event": 259, "kind": "tool_call", "tool": "wait", "call": 126, "content_redacted": true}
+{"event": 260, "kind": "tool_result", "call": 126, "content_redacted": true}
+{"event": 261, "kind": "tool_call", "tool": "wait", "call": 127, "content_redacted": true}
+{"event": 262, "kind": "tool_result", "call": 127, "content_redacted": true}
+{"event": 263, "kind": "tool_call", "tool": "wait", "call": 128, "content_redacted": true}
+{"event": 264, "kind": "tool_result", "call": 128, "content_redacted": true}
+{"event": 265, "kind": "tool_call", "tool": "exec", "call": 129, "content_redacted": true}
+{"event": 266, "kind": "tool_result", "call": 129, "content_redacted": true}
+{"event": 267, "kind": "tool_call", "tool": "exec", "call": 130, "content_redacted": true}
+{"event": 268, "kind": "tool_result", "call": 130, "content_redacted": true}
+{"event": 269, "kind": "tool_call", "tool": "exec", "call": 131, "content_redacted": true}
+{"event": 270, "kind": "tool_result", "call": 131, "content_redacted": true}
+{"event": 271, "kind": "tool_call", "tool": "exec", "call": 132, "content_redacted": true}
+{"event": 272, "kind": "tool_result", "call": 132, "content_redacted": true}
+{"event": 273, "kind": "tool_call", "tool": "wait", "call": 133, "content_redacted": true}
+{"event": 274, "kind": "tool_result", "call": 133, "content_redacted": true}
+{"event": 275, "kind": "tool_call", "tool": "wait", "call": 134, "content_redacted": true}
+{"event": 276, "kind": "tool_result", "call": 134, "content_redacted": true}
+{"event": 277, "kind": "tool_call", "tool": "wait", "call": 135, "content_redacted": true}
+{"event": 278, "kind": "tool_result", "call": 135, "content_redacted": true}
+{"event": 279, "kind": "tool_call", "tool": "wait", "call": 136, "content_redacted": true}
+{"event": 280, "kind": "tool_result", "call": 136, "content_redacted": true}
+{"event": 281, "kind": "tool_call", "tool": "wait", "call": 137, "content_redacted": true}
+{"event": 282, "kind": "tool_result", "call": 137, "content_redacted": true}
+{"event": 283, "kind": "tool_call", "tool": "wait", "call": 138, "content_redacted": true}
+{"event": 284, "kind": "tool_result", "call": 138, "content_redacted": true}
+{"event": 285, "kind": "tool_call", "tool": "wait", "call": 139, "content_redacted": true}
+{"event": 286, "kind": "tool_result", "call": 139, "content_redacted": true}
+{"event": 287, "kind": "tool_call", "tool": "wait", "call": 140, "content_redacted": true}
+{"event": 288, "kind": "tool_result", "call": 140, "content_redacted": true}
+{"event": 289, "kind": "tool_call", "tool": "wait", "call": 141, "content_redacted": true}
+{"event": 290, "kind": "tool_result", "call": 141, "content_redacted": true}
+{"event": 291, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 292, "kind": "tool_call", "tool": "exec", "call": 142, "content_redacted": true}
+{"event": 293, "kind": "tool_result", "call": 142, "content_redacted": true}
+{"event": 294, "kind": "tool_call", "tool": "wait", "call": 143, "content_redacted": true}
+{"event": 295, "kind": "tool_result", "call": 143, "content_redacted": true}
+{"event": 296, "kind": "tool_call", "tool": "exec", "call": 144, "content_redacted": true}
+{"event": 297, "kind": "tool_result", "call": 144, "content_redacted": true}
+{"event": 298, "kind": "tool_call", "tool": "wait", "call": 145, "content_redacted": true}
+{"event": 299, "kind": "tool_result", "call": 145, "content_redacted": true}
+{"event": 300, "kind": "tool_call", "tool": "exec", "call": 146, "content_redacted": true}
+{"event": 301, "kind": "tool_result", "call": 146, "content_redacted": true}
+{"event": 302, "kind": "tool_call", "tool": "exec", "call": 147, "content_redacted": true}
+{"event": 303, "kind": "tool_result", "call": 147, "content_redacted": true}
+{"event": 304, "kind": "tool_call", "tool": "exec", "call": 148, "content_redacted": true}
+{"event": 305, "kind": "tool_result", "call": 148, "content_redacted": true}
+{"event": 306, "kind": "tool_call", "tool": "wait", "call": 149, "content_redacted": true}
+{"event": 307, "kind": "tool_result", "call": 149, "content_redacted": true}
+{"event": 308, "kind": "tool_call", "tool": "wait", "call": 150, "content_redacted": true}
+{"event": 309, "kind": "tool_result", "call": 150, "content_redacted": true}
+{"event": 310, "kind": "tool_call", "tool": "wait", "call": 151, "content_redacted": true}
+{"event": 311, "kind": "tool_result", "call": 151, "content_redacted": true}
+{"event": 312, "kind": "tool_call", "tool": "wait", "call": 152, "content_redacted": true}
+{"event": 313, "kind": "tool_result", "call": 152, "content_redacted": true}
+{"event": 314, "kind": "tool_call", "tool": "wait", "call": 153, "content_redacted": true}
+{"event": 315, "kind": "tool_result", "call": 153, "content_redacted": true}
+{"event": 316, "kind": "tool_call", "tool": "wait", "call": 154, "content_redacted": true}
+{"event": 317, "kind": "tool_result", "call": 154, "content_redacted": true}
+{"event": 318, "kind": "tool_call", "tool": "wait", "call": 155, "content_redacted": true}
+{"event": 319, "kind": "tool_result", "call": 155, "content_redacted": true}
+{"event": 320, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 321, "kind": "tool_call", "tool": "exec", "call": 156, "content_redacted": true}
+{"event": 322, "kind": "tool_result", "call": 156, "content_redacted": true}
+{"event": 323, "kind": "tool_call", "tool": "wait", "call": 157, "content_redacted": true}
+{"event": 324, "kind": "tool_result", "call": 157, "content_redacted": true}
+{"event": 325, "kind": "tool_call", "tool": "exec", "call": 158, "content_redacted": true}
+{"event": 326, "kind": "tool_result", "call": 158, "content_redacted": true}
+{"event": 327, "kind": "tool_call", "tool": "wait", "call": 159, "content_redacted": true}
+{"event": 328, "kind": "tool_result", "call": 159, "content_redacted": true}
+{"event": 329, "kind": "tool_call", "tool": "exec", "call": 160, "content_redacted": true}
+{"event": 330, "kind": "tool_result", "call": 160, "content_redacted": true}
+{"event": 331, "kind": "tool_call", "tool": "exec", "call": 161, "content_redacted": true}
+{"event": 332, "kind": "tool_result", "call": 161, "content_redacted": true}
+{"event": 333, "kind": "tool_call", "tool": "wait", "call": 162, "content_redacted": true}
+{"event": 334, "kind": "tool_result", "call": 162, "content_redacted": true}
+{"event": 335, "kind": "tool_call", "tool": "wait", "call": 163, "content_redacted": true}
+{"event": 336, "kind": "tool_result", "call": 163, "content_redacted": true}
+{"event": 337, "kind": "tool_call", "tool": "wait", "call": 164, "content_redacted": true}
+{"event": 338, "kind": "tool_result", "call": 164, "content_redacted": true}
+{"event": 339, "kind": "tool_call", "tool": "wait", "call": 165, "content_redacted": true}
+{"event": 340, "kind": "tool_result", "call": 165, "content_redacted": true}
+{"event": 341, "kind": "tool_call", "tool": "wait", "call": 166, "content_redacted": true}
+{"event": 342, "kind": "tool_result", "call": 166, "content_redacted": true}
+{"event": 343, "kind": "tool_call", "tool": "wait", "call": 167, "content_redacted": true}
+{"event": 344, "kind": "tool_result", "call": 167, "content_redacted": true}
+{"event": 345, "kind": "tool_call", "tool": "wait", "call": 168, "content_redacted": true}
+{"event": 346, "kind": "tool_result", "call": 168, "content_redacted": true}
+{"event": 347, "kind": "tool_call", "tool": "wait", "call": 169, "content_redacted": true}
+{"event": 348, "kind": "tool_result", "call": 169, "content_redacted": true}
+{"event": 349, "kind": "tool_call", "tool": "wait", "call": 170, "content_redacted": true}
+{"event": 350, "kind": "tool_result", "call": 170, "content_redacted": true}
+{"event": 351, "kind": "tool_call", "tool": "wait", "call": 171, "content_redacted": true}
+{"event": 352, "kind": "tool_result", "call": 171, "content_redacted": true}
+{"event": 353, "kind": "tool_call", "tool": "wait", "call": 172, "content_redacted": true}
+{"event": 354, "kind": "tool_result", "call": 172, "content_redacted": true}
+{"event": 355, "kind": "tool_call", "tool": "wait", "call": 173, "content_redacted": true}
+{"event": 356, "kind": "tool_result", "call": 173, "content_redacted": true}
+{"event": 357, "kind": "tool_call", "tool": "wait", "call": 174, "content_redacted": true}
+{"event": 358, "kind": "tool_result", "call": 174, "content_redacted": true}
+{"event": 359, "kind": "tool_call", "tool": "wait", "call": 175, "content_redacted": true}
+{"event": 360, "kind": "tool_result", "call": 175, "content_redacted": true}
+{"event": 361, "kind": "message", "role": "assistant", "content_redacted": true}
+{"event": 362, "kind": "tool_call", "tool": "exec", "call": 176, "content_redacted": true}
+{"event": 363, "kind": "tool_result", "call": 176, "content_redacted": true}
+{"event": 364, "kind": "tool_call", "tool": "wait", "call": 177, "content_redacted": true}
+{"event": 365, "kind": "tool_result", "call": 177, "content_redacted": true}
+{"event": 366, "kind": "tool_call", "tool": "exec", "call": 178, "content_redacted": true}
+{"event": 367, "kind": "tool_result", "call": 178, "content_redacted": true}
+{"event": 368, "kind": "tool_call", "tool": "exec", "call": 179, "content_redacted": true}
+{"event": 369, "kind": "tool_result", "call": 179, "content_redacted": true}
+{"event": 370, "kind": "tool_call", "tool": "wait", "call": 180, "content_redacted": true}
+{"event": 371, "kind": "tool_result", "call": 180, "content_redacted": true}
+{"event": 372, "kind": "tool_call", "tool": "exec", "call": 181, "content_redacted": true}
+{"event": 373, "kind": "tool_result", "call": 181, "content_redacted": true}
+{"event": 374, "kind": "tool_call", "tool": "exec", "call": 182, "content_redacted": true}
+{"event": 375, "kind": "tool_result", "call": 182, "content_redacted": true}
+{"event": 376, "kind": "tool_call", "tool": "exec", "call": 183, "content_redacted": true}

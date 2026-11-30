@@ -1,0 +1,102 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Blog (52397, 280), raw response [0.0, 1424.0]
+Blog seed 0: checkpoint exists
+Blog seed 1: checkpoint exists
+Blog seed 2: checkpoint exists
+Blog seed 3: checkpoint exists
+Blog seed 4: checkpoint exists
+Blog seed 5: checkpoint exists
+Blog seed 6: checkpoint exists
+Blog seed 7: checkpoint exists
+Blog seed 8: checkpoint exists
+Blog seed 9: checkpoint exists
+Blog seed 10: checkpoint exists
+Blog seed 11: checkpoint exists
+Blog seed 12: checkpoint exists
+Blog seed 13: checkpoint exists
+Blog seed 14: checkpoint exists
+Blog seed 15: checkpoint exists
+Blog seed 16: checkpoint exists
+Blog seed 17: checkpoint exists
+Blog seed 18: checkpoint exists
+Blog seed 19: checkpoint exists
+Blog seed 20: checkpoint exists
+Blog seed 21: checkpoint exists
+Blog seed 22: checkpoint exists
+Blog seed 23: checkpoint exists
+Blog seed 24: checkpoint exists
+Blog seed 25: checkpoint exists
+Blog seed 26: checkpoint exists
+Blog seed 27: checkpoint exists
+Blog seed 28: checkpoint exists
+Blog seed 29: checkpoint exists
+Fb1 (40948, 53), raw response [0.0, 1305.0]
+Fb1 seed 0: checkpoint exists
+Fb1 seed 1: checkpoint exists
+Fb1 seed 2: checkpoint exists
+Fb1 seed 3: checkpoint exists
+Fb1 seed 4: checkpoint exists
+Fb1 seed 5: checkpoint exists
+Fb1 seed 6: checkpoint exists
+Fb1 seed 7: checkpoint exists
+Fb1 seed 8: checkpoint exists
+Fb1 seed 9: checkpoint exists
+Fb1 seed 10: checkpoint exists
+Fb1 seed 11: checkpoint exists
+Fb1 seed 12: checkpoint exists
+Fb1 seed 13: checkpoint exists
+Fb1 seed 14: checkpoint exists
+Fb1 seed 15: checkpoint exists
+Fb1 seed 16: checkpoint exists
+Fb1 seed 17: checkpoint exists
+Fb1 seed 18: checkpoint exists
+Fb1 seed 19: checkpoint exists
+Fb1 seed 20: checkpoint exists
+Fb1 seed 21: checkpoint exists
+Fb1 seed 22: checkpoint exists
+Fb1 seed 23: checkpoint exists
+Fb1 seed 24: checkpoint exists
+Fb1 seed 25: checkpoint exists
+Fb1 seed 26: checkpoint exists
+Fb1 seed 27: checkpoint exists
+Fb1 seed 28: checkpoint exists
+Fb1 seed 29: checkpoint exists
+Fb2 (81311, 53), raw response [0.0, 1966.0]
+Fb2 seed 0: checkpoint exists
+Fb2 seed 1: checkpoint exists
+Fb2 seed 2: checkpoint exists
+Fb2 seed 3: checkpoint exists
+Fb2 seed 4: checkpoint exists
+Fb2 seed 5: checkpoint exists
+Fb2 seed 6: checkpoint exists
+Fb2 seed 7: checkpoint exists
+Fb2 seed 8: checkpoint exists
+Fb2 seed 9: checkpoint exists
+Fb2 seed 10: checkpoint exists
+Fb2 seed 11: checkpoint exists
+Fb2 seed 12: checkpoint exists
+Fb2 seed 13: checkpoint exists
+Fb2 seed 14: checkpoint exists
+Fb2 seed 15: checkpoint exists
+Fb2 seed 16: checkpoint exists
+Fb2 seed 17: checkpoint exists
+Fb2 seed 18: checkpoint exists
+Fb2 seed 19: checkpoint exists
+Fb2 seed 20: checkpoint exists
+Fb2 seed 21: checkpoint exists
+Fb2 seed 22: checkpoint exists
+Fb2 seed 23: checkpoint exists
+Fb2 seed 24: checkpoint exists
+Fb2 seed 25: checkpoint exists
+Fb2 seed 26: checkpoint exists
+Fb2 seed 27: checkpoint exists
+Fb2 seed 28: checkpoint exists
+Fb2 seed 29: checkpoint exists

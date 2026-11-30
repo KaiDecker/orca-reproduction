@@ -1,0 +1,13 @@
+{
+  "dataset": "Fb2",
+  "seed": 10,
+  "method": "CRD-residual",
+  "signature": "940949bcd582eba0f13e4a37b88e824754aeaf4109aa1ef9e3dc60a651ad8daa",
+  "cover": 0.931,
+  "cond_cover": 0.8137254901960784,
+  "eff": 25.458707493341628,
+  "runtime_sec": 0.012712499999906868,
+  "calibrate_sec": 0.012431600000127219,
+  "wall_sec": 1.995706000001519,
+  "peak_mib": 551.54296875
+}

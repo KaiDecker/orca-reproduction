@@ -1,0 +1,4 @@
+Resolved 2 packages in 1.36s
+Installed 2 packages in 587ms
+ + colorama==0.4.6
+ + tqdm==4.67.1

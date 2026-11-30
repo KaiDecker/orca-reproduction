@@ -1,0 +1,216 @@
+load .venv\Lib\site-packages\ortools\.libs\zlib1.dll...
+load .venv\Lib\site-packages\ortools\.libs\abseil_dll.dll...
+load .venv\Lib\site-packages\ortools\.libs\utf8_validity.dll...
+load .venv\Lib\site-packages\ortools\.libs\re2.dll...
+load .venv\Lib\site-packages\ortools\.libs\libprotobuf.dll...
+load .venv\Lib\site-packages\ortools\.libs\highs.dll...
+load .venv\Lib\site-packages\ortools\.libs\ortools.dll...
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+MIP has 215 rows; 679 cols; 1049 nonzeros; 179 integer variables (179 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e-17, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [4e+02, 4e+02]
+WARNING: Problem has some excessively small costs
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+
+Presolve is switched off
+
+MIP start solution is feasible: objective value is 1.99410349356
+
+Solving MIP model with:
+   215 rows
+   679 cols (179 binary, 0 integer, 0 implied int., 480 continuous, 20 domain fixed)
+   1049 nonzeros
+   Thread count: 10 available cores, 16 logical processors, using up to 4 workers across 4 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            1.199738556        Large        0      0      0         0     0.0s
+         0       0         0   0.00%   0.3333333333    1.199738556       72.22%        0      0     13        80     0.0s
+ C       0       0         0   0.00%   0.7648201563    1.16269306        34.22%       66      6     13       115     0.1s
+ L       0       0         0   0.00%   0.9324040171    0.9845314801       5.29%     1034     23     13       238     0.2s
+
+Symmetry detection completed in 0.0s
+No symmetry present
+
+         6       0         6 100.00%   0.9845314801    0.9845314801       0.00%     1078     20     95       457     0.4s
+
+Solving report
+  Status            Optimal
+  Primal bound      0.9845314801
+  Dual bound        0.9845314801
+  Gap               0%
+  P-D integral      0.09
+  Solution status   feasible
+                    0.9845314801 (objective)
+  Timing            0.37
+                    0.01 (Presolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.01 [3]
+                    0.36 (Solve)
+                        MIP    time [calls] = 0.33 [1]
+                        subMIP time [calls] = 0.03 [3]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [3]
+  Max sub-MIP depth 2
+  Nodes             6
+  Repair LPs        0
+  LP iterations     457
+                    22 (strong br.)
+                    248 (separation)
+                    44 (heuristics)
+status: HighsModelStatus.kOptimal info: 0.9845314801001568 0.9845314801001568 0.0 0.0 count: 679
+solution cost 0.9845314801001568 covered indicator sum 450.0
+{'thresholds': array([0.14980544, 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.83472604]), 'details': {'solver': 'HiGHS', 'status': 'Optimal', 'certified_optimal': True, 'objective_total': 0.9845314801001568, 'best_bound': 0.9845314801001568, 'optimality_gap': 0.0, 'time_limit': 45, 'wall_time': 0.37165880000247853, 'nodes': 6, 'warm_start_used_as_output': False, 'exploration_count': 450, 'exploration_quota': 450}}
+MIP has 215 rows; 679 cols; 1049 nonzeros; 179 integer variables (179 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e-17, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [4e+02, 4e+02]
+WARNING: Problem has some excessively small costs
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+
+Presolve is switched off
+
+MIP start solution is feasible: objective value is 1.99410349356
+
+Solving MIP model with:
+   215 rows
+   679 cols (179 binary, 0 integer, 0 implied int., 480 continuous, 20 domain fixed)
+   1049 nonzeros
+   Thread count: 10 available cores, 16 logical processors, using up to 4 workers across 4 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            1.199738556        Large        0      0      0         0     0.0s
+         0       0         0   0.00%   0.3333333333    1.199738556       72.22%        0      0     13        80     0.0s
+ C       0       0         0   0.00%   0.7648201563    1.16269306        34.22%       66      6     13       115     0.1s
+ L       0       0         0   0.00%   0.9324040171    0.9845314801       5.29%     1034     23     13       238     0.2s
+
+Symmetry detection completed in 0.0s
+No symmetry present
+
+         6       0         6 100.00%   0.9845314801    0.9845314801       0.00%     1078     20     95       457     0.4s
+
+Solving report
+  Status            Optimal
+  Primal bound      0.9845314801
+  Dual bound        0.9845314801
+  Gap               0%
+  P-D integral      0.09
+  Solution status   feasible
+                    0.9845314801 (objective)
+  Timing            0.36
+                    0.01 (Presolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.01 [3]
+                    0.35 (Solve)
+                        MIP    time [calls] = 0.32 [1]
+                        subMIP time [calls] = 0.03 [3]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [3]
+  Max sub-MIP depth 2
+  Nodes             6
+  Repair LPs        0
+  LP iterations     457
+                    22 (strong br.)
+                    248 (separation)
+                    44 (heuristics)
+status: HighsModelStatus.kOptimal info: 0.9845314801001568 0.9845314801001568 0.0 0.0 count: 679
+solution cost 0.9845314801001568 covered indicator sum 450.0
+{'thresholds': array([0.14980544, 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.83472604]), 'details': {'solver': 'HiGHS', 'status': 'Optimal', 'certified_optimal': True, 'objective_total': 0.9845314801001568, 'best_bound': 0.9845314801001568, 'optimality_gap': 0.0, 'time_limit': 45, 'wall_time': 0.35747989999799756, 'nodes': 6, 'warm_start_used_as_output': False, 'exploration_count': 450, 'exploration_quota': 450}}
+MIP has 215 rows; 679 cols; 1049 nonzeros; 179 integer variables (179 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e-17, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [4e+02, 4e+02]
+WARNING: Problem has some excessively small costs
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+
+Presolve is switched off
+
+MIP start solution is feasible: objective value is 1.99410349356
+
+Solving MIP model with:
+   215 rows
+   679 cols (179 binary, 0 integer, 0 implied int., 480 continuous, 20 domain fixed)
+   1049 nonzeros
+   Thread count: 10 available cores, 16 logical processors, using up to 4 workers across 4 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            1.199738556        Large        0      0      0         0     0.0s
+         0       0         0   0.00%   0.3333333333    1.199738556       72.22%        0      0     13        80     0.0s
+ C       0       0         0   0.00%   0.7648201563    1.16269306        34.22%       66      6     13       115     0.1s
+ L       0       0         0   0.00%   0.9324040171    0.9845314801       5.29%     1034     23     13       238     0.3s
+
+Symmetry detection completed in 0.0s
+No symmetry present
+
+         6       0         6 100.00%   0.9845314801    0.9845314801       0.00%     1078     20     95       457     0.4s
+
+Solving report
+  Status            Optimal
+  Primal bound      0.9845314801
+  Dual bound        0.9845314801
+  Gap               0%
+  P-D integral      0.10
+  Solution status   feasible
+                    0.9845314801 (objective)
+  Timing            0.43
+                    0.01 (Presolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.01 [3]
+                    0.42 (Solve)
+                        MIP    time [calls] = 0.39 [1]
+                        subMIP time [calls] = 0.03 [3]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [3]
+  Max sub-MIP depth 2
+  Nodes             6
+  Repair LPs        0
+  LP iterations     457
+                    22 (strong br.)
+                    248 (separation)
+                    44 (heuristics)
+status: HighsModelStatus.kOptimal info: 0.9845314801001568 0.9845314801001568 0.0 0.0 count: 679
+solution cost 0.9845314801001568 covered indicator sum 450.0
+{'thresholds': array([0.14980544, 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.        ,
+       0.        , 0.        , 0.        , 0.        , 0.83472604]), 'details': {'solver': 'HiGHS', 'status': 'Optimal', 'certified_optimal': True, 'objective_total': 0.9845314801001568, 'best_bound': 0.9845314801001568, 'optimality_gap': 0.0, 'time_limit': 45, 'wall_time': 0.4320928999950411, 'nodes': 6, 'warm_start_used_as_output': False, 'exploration_count': 450, 'exploration_quota': 450}}

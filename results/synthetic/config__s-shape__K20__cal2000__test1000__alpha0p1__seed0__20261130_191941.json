@@ -1,0 +1,30 @@
+{
+  "dataset": "s-shape",
+  "n": 5000,
+  "n_train": 2000,
+  "n_calib": 2000,
+  "n_test": 1000,
+  "noise": 0.01,
+  "seed": 0,
+  "n_exp": 1,
+  "alpha": 0.1,
+  "n_sample": 20,
+  "k_neighbor": null,
+  "solvers": [
+    "milp",
+    "lp",
+    "greedy"
+  ],
+  "milp_time_limit": 60.0,
+  "with_zero": false,
+  "epochs": 500,
+  "lr": 0.005,
+  "hidden": 256,
+  "dropout": 0.1,
+  "batch_size": 512,
+  "eff_grid": 120,
+  "out_dir": "results/synthetic",
+  "tag": "",
+  "train_sec": 22.311660051345825,
+  "sample_sec": 0.06817126274108887
+}

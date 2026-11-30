@@ -1,0 +1,9 @@
+Resolved 3 packages in 1.81s
+Downloading numba (2.6MiB)
+Downloading llvmlite (36.4MiB)
+ Downloaded numba
+ Downloaded llvmlite
+Prepared 2 packages in 7m 13s
+Installed 2 packages in 468ms
+ + llvmlite==0.46.0
+ + numba==0.63.1
